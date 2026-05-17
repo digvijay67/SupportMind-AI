@@ -40,7 +40,6 @@ htmlcov/
 .ruff_cache/
 
 # Docker
-.dockerignore
 
 # Alembic
 migrations/versions/*.py

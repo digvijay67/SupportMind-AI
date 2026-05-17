@@ -1,0 +1,25 @@
+# Ignore git metadata and local developer files
+.git
+.gitignore
+.github
+
+# Ignore Python build artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pytest_cache/
+
+# Ignore virtual environments and editor metadata
+.venv/
+venv/
+.Python
+
+# Ignore test and docs files not needed in the image
+tests/
+pytest_output.txt
+README.md
+
+# Ignore local environment files
+.env
+.env.*
